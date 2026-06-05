@@ -1,0 +1,15 @@
+{
+  "id": "windows-chicago-bfdi",
+  "name": "Chicago",
+  "type": "pet",
+  "style": "BFDI-inspired retro wordmark character",
+  "asset": "assets/pets/windows-chicago-bfdi.svg",
+  "description": "A living Windows Chicago wordmark with BFDI-style black limbs, round eyes, and a simple smile.",
+  "tags": [
+    "bfdi",
+    "windows-chicago",
+    "retro",
+    "wordmark",
+    "character"
+  ]
+}
